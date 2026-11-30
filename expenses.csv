@@ -1,0 +1,10 @@
+id,date,category,description,amount
+1,2026-10-20,Books & Study,Data Structures Textbook,350.00
+2,2026-10-25,Food,Birthday Treat for Friends,220.00
+3,2026-11-01,Food,Hostel Mess & Tea,250.00
+4,2026-11-03,Books & Study,Python Reference Notebook,180.00
+5,2026-11-05,Transport,Metro Card Recharge,400.00
+6,2026-11-07,Entertainment,Weekend Movie Ticket,320.00
+7,2026-11-10,Utilities,Mobile Data Pack,299.00
+8,2026-11-12,Food,Campus Canteen Lunch,140.00
+9,2026-11-15,Food,Evening snacks,50.00
